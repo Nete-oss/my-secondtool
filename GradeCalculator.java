@@ -4,5 +4,6 @@ public class GradeCalculator {
  }
  public static void main(String[] args) {
  System.out.println(average(70, 80, 91));
+ system.out.println(average(100.68.46));
  }
 }
